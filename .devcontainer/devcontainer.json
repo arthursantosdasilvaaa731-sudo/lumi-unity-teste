@@ -1,0 +1,10 @@
+{
+  "name": "Lumi - licença Unity",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu-22.04",
+  "features": {
+    "ghcr.io/devcontainers/features/desktop-lite:1": { "password": "lumi", "webPort": "6080" }
+  },
+  "forwardPorts": [6080],
+  "portsAttributes": { "6080": { "label": "Tela (Unity Hub)", "onAutoForward": "openBrowser" } },
+  "postCreateCommand": "bash .devcontainer/instalar-unity-hub.sh"
+}
